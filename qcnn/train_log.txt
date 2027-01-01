@@ -1,0 +1,44 @@
+Trainable parameters (all quantum gate angles): 602
+  epoch 1 step  200/860  loss 1.7458
+  epoch 1 step  400/860  loss 1.6810
+  epoch 1 step  600/860  loss 1.6456
+  epoch 1 step  800/860  loss 1.6215
+Epoch 1: train loss 1.6169  val accuracy 79.50%  (107s)  ← best, saved
+  epoch 2 step  200/860  loss 1.5414
+  epoch 2 step  400/860  loss 1.5297
+  epoch 2 step  600/860  loss 1.5219
+  epoch 2 step  800/860  loss 1.5052
+Epoch 2: train loss 1.4983  val accuracy 77.14%  (103s)
+  epoch 3 step  200/860  loss 1.3700
+  epoch 3 step  400/860  loss 1.3492
+  epoch 3 step  600/860  loss 1.3313
+  epoch 3 step  800/860  loss 1.3199
+Epoch 3: train loss 1.3169  val accuracy 79.64%  (100s)  ← best, saved
+  epoch 4 step  200/860  loss 1.2673
+  epoch 4 step  400/860  loss 1.2669
+  epoch 4 step  600/860  loss 1.2623
+  epoch 4 step  800/860  loss 1.2582
+Epoch 4: train loss 1.2580  val accuracy 80.24%  (100s)  ← best, saved
+  epoch 5 step  200/860  loss 1.2471
+  epoch 5 step  400/860  loss 1.2459
+  epoch 5 step  600/860  loss 1.2453
+  epoch 5 step  800/860  loss 1.2419
+Epoch 5: train loss 1.2404  val accuracy 81.38%  (102s)  ← best, saved
+  epoch 6 step  200/860  loss 1.2320
+  epoch 6 step  400/860  loss 1.2321
+  epoch 6 step  600/860  loss 1.2289
+  epoch 6 step  800/860  loss 1.2287
+Epoch 6: train loss 1.2286  val accuracy 81.40%  (101s)  ← best, saved
+  epoch 7 step  200/860  loss 1.2259
+  epoch 7 step  400/860  loss 1.2244
+  epoch 7 step  600/860  loss 1.2222
+  epoch 7 step  800/860  loss 1.2215
+Epoch 7: train loss 1.2209  val accuracy 81.58%  (101s)  ← best, saved
+  epoch 8 step  200/860  loss 1.2164
+  epoch 8 step  400/860  loss 1.2201
+  epoch 8 step  600/860  loss 1.2192
+  epoch 8 step  800/860  loss 1.2177
+Epoch 8: train loss 1.2177  val accuracy 81.78%  (101s)  ← best, saved
+
+Final TEST accuracy (10,000 unseen images): 82.47%
+Saved model to /Users/vishavgupta/Documents/PennyLane/qcnn/qcnn_model.pt and sample images to /Users/vishavgupta/Documents/PennyLane/qcnn/samples

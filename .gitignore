@@ -1,0 +1,12 @@
+# Only the model code is tracked; everything else in this folder stays local.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/hybrid_classifier/
+!/qcnn/
+!/test_images/
+
+__pycache__/
+*.pyc
+.DS_Store

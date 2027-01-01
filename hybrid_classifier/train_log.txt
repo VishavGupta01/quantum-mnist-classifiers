@@ -1,0 +1,42 @@
+Parameters: 46426 total, 36 of them inside the quantum circuit
+  epoch 1 step  200/938  loss 2.0450
+  epoch 1 step  400/938  loss 1.8778
+  epoch 1 step  600/938  loss 1.7448
+  epoch 1 step  800/938  loss 1.6334
+Epoch 1: train loss 1.5694  test accuracy 62.80%  (9s)
+  epoch 2 step  200/938  loss 1.0952
+  epoch 2 step  400/938  loss 1.0475
+  epoch 2 step  600/938  loss 0.9987
+  epoch 2 step  800/938  loss 0.9558
+Epoch 2: train loss 0.9265  test accuracy 87.38%  (9s)
+  epoch 3 step  200/938  loss 0.7091
+  epoch 3 step  400/938  loss 0.6752
+  epoch 3 step  600/938  loss 0.6512
+  epoch 3 step  800/938  loss 0.6284
+Epoch 3: train loss 0.6136  test accuracy 88.68%  (9s)
+  epoch 4 step  200/938  loss 0.5025
+  epoch 4 step  400/938  loss 0.4820
+  epoch 4 step  600/938  loss 0.4688
+  epoch 4 step  800/938  loss 0.4552
+Epoch 4: train loss 0.4455  test accuracy 98.79%  (9s)
+  epoch 5 step  200/938  loss 0.3595
+  epoch 5 step  400/938  loss 0.3343
+  epoch 5 step  600/938  loss 0.2991
+  epoch 5 step  800/938  loss 0.2711
+Epoch 5: train loss 0.2551  test accuracy 97.76%  (9s)
+  epoch 6 step  200/938  loss 0.1652
+  epoch 6 step  400/938  loss 0.1563
+  epoch 6 step  600/938  loss 0.1538
+  epoch 6 step  800/938  loss 0.1496
+Epoch 6: train loss 0.1490  test accuracy 98.48%  (9s)
+  epoch 7 step  200/938  loss 0.1222
+  epoch 7 step  400/938  loss 0.1225
+  epoch 7 step  600/938  loss 0.1264
+  epoch 7 step  800/938  loss 0.1261
+Epoch 7: train loss 0.1244  test accuracy 99.04%  (9s)
+  epoch 8 step  200/938  loss 0.1254
+  epoch 8 step  400/938  loss 0.1208
+  epoch 8 step  600/938  loss 0.1147
+  epoch 8 step  800/938  loss 0.1112
+Epoch 8: train loss 0.1108  test accuracy 98.76%  (9s)
+Saved model to /Users/vishavgupta/Documents/PennyLane/hybrid_classifier/hybrid_model.pt and sample images to /Users/vishavgupta/Documents/PennyLane/hybrid_classifier/samples
